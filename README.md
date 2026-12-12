@@ -1,0 +1,1 @@
+# Minimizing-Fisher-Information-and-Prescribing-Optimal-Weights-for-Sums-of-Gaussian-Scale-Mixtures
